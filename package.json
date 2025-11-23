@@ -1,0 +1,15 @@
+{
+  "name": "cd-grabber",
+  "version": "1.0.0",
+  "description": "Rescue files from a failing CD with automatic retry",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "help": "node index.js --help"
+  },
+  "keywords": ["cd", "backup", "rescue"],
+  "author": "",
+  "license": "ISC"
+}
+
